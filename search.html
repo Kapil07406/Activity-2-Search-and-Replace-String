@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Search and Replace</title>
+</head>
+
+<body>
+
+    <h1>String Search and Replace</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        let message = "JavaScript is easy to learn";
+
+        let result = "";
+
+        result += "Original: " + message + "<br><br>";
+
+        result += "Includes easy: " +
+            message.includes("easy") + "<br>";
+
+        result += "Position of easy: " +
+            message.indexOf("easy") + "<br>";
+
+        result += "Search learn: " +
+            message.search("learn") + "<br>";
+
+        let newMessage = message.replace("easy", "interesting");
+
+        result += "Updated String: " + newMessage;
+
+        document.getElementById("output").innerHTML = result;
+
+    </script>
+
+</body>
+
+</html>
